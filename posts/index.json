@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "css-flexbox-basics",
+    "title": "CSS Flexbox 기초: 한 줄 배치 쉽게 하기",
+    "date": "2026-12-01",
+    "tags": ["CSS", "기초"],
+    "summary": "부모에 display: flex 한 줄이면 자식 요소를 가로로 나란히 정렬할 수 있습니다."
+  },
+  {
+    "slug": "today-i-learned",
+    "title": "오늘 배운 것",
+    "date": "2026-12-01",
+    "tags": ["HTML", "CSS", "JavaScript", "회고"],
+    "summary": "클로드 코드로 블로그를 만들며 정리한 HTML, CSS, JavaScript의 역할."
+  },
+  {
+    "slug": "hello-world",
+    "title": "Hello, World! 마크다운 블로그 시작",
+    "date": "2026-12-01",
+    "tags": ["소개", "마크다운"],
+    "summary": "지원하는 마크다운 문법을 한눈에 보여주는 첫 번째 글입니다."
+  },
+  {
+    "slug": "dark-mode-notes",
+    "title": "다크 모드를 구현하는 방법",
+    "date": "2026-11-28",
+    "tags": ["CSS", "JavaScript"],
+    "summary": "CSS 변수와 data-theme 속성으로 만드는 깜빡임 없는 다크 모드."
+  }
+]

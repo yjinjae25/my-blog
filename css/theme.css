@@ -1,0 +1,30 @@
+/* 라이트/다크 테마 변수. 색상은 여기서만 정의한다. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-subtle: #f6f8fa;
+  --text: #1f2328;
+  --text-muted: #59636e;
+  --border: #d1d9e0;
+  --link: #0969da;
+  --link-hover: #0550ae;
+  --accent: #0969da;
+  --code-bg: #eff2f5;
+  --header-bg: rgba(255, 255, 255, 0.85);
+  --shadow: 0 1px 2px rgba(31, 35, 40, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --bg-subtle: #151b23;
+  --text: #e6edf3;
+  --text-muted: #9198a1;
+  --border: #30363d;
+  --link: #4493f8;
+  --link-hover: #79b8ff;
+  --accent: #4493f8;
+  --code-bg: #1c232c;
+  --header-bg: rgba(13, 17, 23, 0.85);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
